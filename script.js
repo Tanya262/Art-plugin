@@ -9,18 +9,20 @@ window.onload = function () {
   let isDrawing = false;
   context.strokeStyle = "black";
 
-  //Handle brush size
+  //brush size
   let brush = document.getElementById("brush");
 
   brush.addEventListener("input", function (brush) {
     context.lineWidth = brush.target.value;
   });
 
-  //Handle Colors
+  //Colors
   let colors = document.getElementsByClassName("colors")[0];
 
   colors.addEventListener("click", function (event) {
-    context.strokeStyle = event.target.value || "black";
+    if (event.target.tagName === "BUTTON") {
+      context.strokeStyle = event.target.value || "black";
+    }
   });
 
   //Mouse Down Event
@@ -57,14 +59,14 @@ window.onload = function () {
     mouseY = (event.clientY - rect.top) * (canvas.height / rect.height);
   }
 
-  //Handle Clear Button
+  //Clear Button
   let clearbutton = document.getElementById("clear");
 
   clearbutton.addEventListener("click", function () {
     context.clearRect(0, 0, canvas.width, canvas.height);
   });
 
-  //Handle Save Button
+  //Save Button
   let saveButton = document.getElementById("save");
 
   saveButton.addEventListener("click", function () {
