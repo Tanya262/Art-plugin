@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        canvas{
+            border: 1px solid black;
+            cursor: crosshair;
+        }
+
+        .colors button{
+            display: inline-block;
+            border: 1px solid #00000026;
+            border-radius: 70%;
+            outline: none;
+            cursor: pointer;
+            width: 20px;
+            height: 20px;
+            margin-bottom: 5px;
+        }
+
+        .colors button:nth-of-type(1){
+            background-color: #fbff00;
+        }
+
+        .colors button:nth-of-type(2){
+            background-color:#009fff;
+        }
+
+        .colors button:nth-of-type(3){
+            background-color:#FF0000;
+        }
+
+        .colors button:nth-of-type(4){
+            background-color: black;
+        }
+
+        .colors button:nth-of-type(6){
+            background-color: #800080;
+        }
+        .colors button:nth-of-type(7){
+            background-color: #D327F5;
+        }
+        .colors button:nth-of-type(8) {
+            background-color: #27F56C;
+        }
+
+        .colors button:nth-of-type(9) {
+            background-color: #F59F27;
+        }
+        .colors button:nth-of-type(10) {
+            background-color: #F527F2;
+        }        
+        .colors button:nth-of-type(11) {
+            background-color: #272EF5;
+        }
+        .colors button:nth-of-type(12) {
+            background-color: #2B7018;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="colors">
+            <button value="#FBFF00"></button>
+            <button value="#009fff"></button>
+            <button value="#000000"></button>
+            <button value="#FF0000"></button>
+            <button value="#800080"></button>
+            <button value="#D327F5"></button>
+            <button value="#27F56C"></button>
+            <button value="#F59F27"></button>
+            <button value="#F527F2"></button>
+            <button value="#272EF5"></button>
+            <button value="#2B7018"></button>
+        </div>
+
+
+        <input type="range" id="brush" value="1" max="5" min="1" step="1"></input>
+        <button id="clear" type="button">Clear</button>
+        <button id="save" type="button">Save</button>
+        <canvas id="paint-canvas" width="640" height="400"></canvas>
+
+        <script src="script.js"></script>
+    </div>
+
+</body>
+</html>
